@@ -1,0 +1,33 @@
+Welcome to the SQL-4-dummies wiki!
+
+SENTENCIAS SQL
+	- MANIPULACION DE DATOS (DML)
+		○ SELECT
+		○ INSERT
+		○ DELETE
+		○ UPDATE
+		
+	- DEFINICION DE DATOS (DDL)
+		○ CREATE
+		○ ALTER
+		○ DROP
+		
+RBDMS > SISTEMA DE GESTION DE BASES DE DATOS RELACIONALES
+	- Se almacena en los objetos de DB -> Tablas
+	- Tabla
+		○ Campo COLUMNA > Vertical - contiene toda la información asociada a cada registro
+		○ Registro FILA > Horizontal
+
+SELECT DISTINCT > VALORES DISTINTOS SIN DUPLICADOS
+SELECT COUNT (DISTINCT name) FROM name > NUMERO DE VALORES DISTINTOS
+
+WHERE > FILTRAR REGISTROS QUE CUMPLEN UNA CONDICION ESPECIFICA
+WHERE NOT Condition > EXCLUIR
+WHERE Condition1 AND Condition2 AND…. ;
+WHERE Condition1 OR Condition2 AND…. ;
+
+
+INSERT INTO > INSERTAR NUEVOS REGISTROS EN UNA TABLA
+
+CONTINUARÁ
+
